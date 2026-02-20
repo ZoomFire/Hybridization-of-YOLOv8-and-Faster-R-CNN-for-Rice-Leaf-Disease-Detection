@@ -1,0 +1,36 @@
+# Core Python
+numpy
+pandas
+matplotlib
+tqdm
+
+# Deep Learning
+torch
+torchvision
+torchaudio
+
+# Computer Vision
+opencv-python
+Pillow
+
+# Detectron2 dependencies
+pycocotools
+fvcore
+iopath
+yacs
+cloudpickle
+omegaconf
+hydra-core
+
+# Detectron2 (installed via wheel, not pip)
+# NOTE: Install manually using CUDA-specific command
+
+# YOLOv8
+ultralytics
+
+# Evaluation & Metrics
+scikit-learn
+
+# Utilities
+pyyaml
+requests

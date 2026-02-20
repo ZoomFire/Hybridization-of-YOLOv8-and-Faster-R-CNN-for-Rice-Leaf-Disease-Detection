@@ -1,0 +1,31 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model weights
+*.pt
+*.pth
+*.h5
+*.pkl
+
+# Dataset
+data/
+pictures/
+runs/
+results/
+temp/
+
+# Output images
+*.png
+*.jpg
+*.jpeg
+
+# Prediction files
+*_predictions.json
+coco_predictions.json
+
+# Notebook checkpoints
+.ipynb_checkpoints/
